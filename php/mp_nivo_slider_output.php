@@ -73,9 +73,9 @@
 
     // Generate the slider
     $viewData = $module->getViewData();
-    $tpl = cSmartyFrontend::getInstance();
-    $tpl->assign('viewData', $viewData);
-    $tpl->display('get.tpl');
+    $template = cSmartyFrontend::getInstance();
+    $template->assign('viewData', $viewData);
+    $template->display('get.tpl');
 
 })();
 
