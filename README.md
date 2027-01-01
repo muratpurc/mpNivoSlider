@@ -144,6 +144,9 @@ speichern, um es später auszugeben.
 
 ## Changelog
 
+**2027-01-01 mpNivoSlider Modul 0.4.1 (für CONTENIDO 4.10.2-dev)**
+- change: Auf PHP 8.0 und CONTENIDO 4.10.2-dev aktualisiert
+
 **2026-09-06 mpNivoSlider Modul 0.4.1 (für CONTENIDO 4.10.2-dev)**
 - change: Auf PHP 8.0 und CONTENIDO 4.10.2-dev aktualisiert
 

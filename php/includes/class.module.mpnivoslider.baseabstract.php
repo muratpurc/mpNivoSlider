@@ -98,54 +98,41 @@ abstract class BaseAbstract
      */
     public const EFFECTS = 'sliceDown,sliceDownLeft,sliceUp,sliceUpLeft,sliceUpDown,sliceUpDownLeft,fold,fade,random,slideInRight,slideInLeft,boxRandom,boxRain,boxRainReverse,boxRainGrow,boxRainGrowReverse';
 
-    /**
-     * Associative order array
-     */
+    /** Associative order array */
     protected array $order;
 
-    /**
-     * Client id
-     */
+    /** Client id */
     protected int $client;
 
-    /**
-     * Language id
-     */
+    /** Language id */
     protected int $lang;
 
-    /**
-     * Client HTML path
-     */
+    /** Client HTML path */
     protected string $htmlPath;
 
-    /**
-     * Client upload directory
-     */
+    /** Client upload directory */
     protected string $uploadDir;
 
-    /**
-     * Absolute path to the client upload directory
-     */
+    /** Absolute path to the client upload directory */
     protected string $absUploadPath;
 
-    /**
-     * HTML path of the current module
-     */
+    /** HTML path of the current module */
     protected string $modulePath;
 
     /**
-     * Module translations
-     * @var string[]
+     * Module translations.
+     *
+     * @var array<string, string>
      */
     protected array $i18n = [];
 
-    /**
-     * Unique module id
-     */
+    /** Unique module id */
     protected string $uid;
 
     /**
-     * Module configuration structure
+     * Module configuration structure.
+     *
+     * @var array<string, mixed>
      */
     protected array $cmsData = [
         'name' => '',
@@ -222,24 +209,24 @@ abstract class BaseAbstract
         $this->validate();
     }
 
-    public function __get($name)
+    public function __get(string $name)
     {
-        return (isset($this->cmsData[$name])) ? $this->cmsData[$name] : null;
+        return $this->cmsData[$name] ?? null;
     }
 
-    public function __set($name, $value)
+    public function __set(string $name, mixed $value)
     {
         if (isset($this->cmsData[$name])) {
             $this->cmsData[$name] = $value;
         }
     }
 
-    public function __isset($name)
+    public function __isset(string $name)
     {
-        return (isset($this->cmsData[$name]));
+        return isset($this->cmsData[$name]);
     }
 
-    public function __unset($name)
+    public function __unset(string $name)
     {
         if (isset($this->cmsData[$name])) {
             unset($this->cmsData[$name]);
@@ -249,7 +236,7 @@ abstract class BaseAbstract
     /**
      * Sets module translations
      *
-     * @param array $translations Associative translations list
+     * @param array<string, string> $translations Associative translations list
      */
     public function setMi18n(array $translations): void
     {

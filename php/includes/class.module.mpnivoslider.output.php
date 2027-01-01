@@ -37,9 +37,7 @@ include_once __DIR__ . '/class.module.mpnivoslider.baseabstract.php';
 class Output extends BaseAbstract
 {
 
-    /**
-     * To store occurred errors
-     */
+    /** To store occurred errors */
     protected string $error = '';
 
     /**

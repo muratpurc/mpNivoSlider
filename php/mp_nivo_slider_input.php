@@ -113,13 +113,15 @@
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_MAX_WIDTH_IMAGES") ?></td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[4]" value="<?php echo $module->maxWidth ?>" aria-label="<?php echo mi18n("MSG_MAX_WIDTH_IMAGES") ?>" /> <?php echo mi18n("PIXEL") ?><br />
+                <input type="text" class="text_medium" name="CMS_VAR[4]" value="<?php echo $module->maxWidth ?>" aria-label="<?php echo mi18n("MSG_MAX_WIDTH_IMAGES") ?>" />
+                <?php echo mi18n("PIXEL") ?><br />
             </td>
         </tr>
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_MAX_HEIGHT_IMAGES") ?></td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[5]" value="<?php echo $module->maxHeight ?>" aria-label="<?php echo mi18n("MSG_MAX_HEIGHT_IMAGES") ?>" /> <?php echo mi18n("PIXEL") ?><br />
+                <input type="text" class="text_medium" name="CMS_VAR[5]" value="<?php echo $module->maxHeight ?>" aria-label="<?php echo mi18n("MSG_MAX_HEIGHT_IMAGES") ?>" />
+                <?php echo mi18n("PIXEL") ?><br />
                 <small><?php echo mi18n("INFO_MAX_HEIGHT_IMAGES") ?></small><br />
                 <br />
             </td>
@@ -135,7 +137,8 @@
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_CACHETIME_IMAGES") ?></td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[6]" value="<?php echo $module->maxCacheTime ?>" aria-label="<?php echo mi18n("INFO_CACHETIME_IMAGES") ?>"/> <?php echo mi18n("MINUTES") ?><br />
+                <input type="text" class="text_medium" name="CMS_VAR[6]" value="<?php echo $module->maxCacheTime ?>" aria-label="<?php echo mi18n("INFO_CACHETIME_IMAGES") ?>"/>
+                <?php echo mi18n("MINUTES") ?><br />
                 <small><?php echo mi18n("INFO_CACHETIME_IMAGES") ?></small>
             </td>
         </tr>
@@ -167,7 +170,8 @@
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("EFFECT") ?>:</td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[8]" value="<?php echo $module->effect ?>" aria-label="<?php echo mi18n("MSG_EFFECT") ?>" /> <small><?php echo mi18n("INFO_EFFECT") ?></small> <br />
+                <input type="text" class="text_medium" name="CMS_VAR[8]" value="<?php echo $module->effect ?>" aria-label="<?php echo mi18n("MSG_EFFECT") ?>" />
+                <small><?php echo mi18n("INFO_EFFECT") ?></small> <br />
                 <?php
                 $effects = implode(', ', explode(',', Purc\Module\MpNivoSlider\Input::EFFECTS)) . '.';
                 ?>
@@ -181,38 +185,44 @@
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_NUM_SLIDES") ?>:</td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[9]" value="<?php echo $module->slices ?>" aria-label="<?php echo mi18n("MSG_NUM_SLIDES") ?>" /> <small><?php echo mi18n("INFO_NUM_SLIDES") ?></small>
+                <input type="text" class="text_medium" name="CMS_VAR[9]" value="<?php echo $module->slices ?>" aria-label="<?php echo mi18n("MSG_NUM_SLIDES") ?>" />
+                <small><?php echo mi18n("INFO_NUM_SLIDES") ?></small>
             </td>
         </tr>
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_NUM_COLS") ?>:</td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[10]" value="<?php echo $module->boxCols ?>" aria-label="<?php echo mi18n("MSG_NUM_COLS") ?>" /> <small><?php echo mi18n("INFO_NUM_COLS") ?></small>
+                <input type="text" class="text_medium" name="CMS_VAR[10]" value="<?php echo $module->boxCols ?>" aria-label="<?php echo mi18n("MSG_NUM_COLS") ?>" />
+                <small><?php echo mi18n("INFO_NUM_COLS") ?></small>
             </td>
         </tr>
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_NUM_ROWS") ?>:</td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[11]" value="<?php echo $module->boxRows ?>" aria-label="<?php echo mi18n("MSG_NUM_ROWS") ?>" /> <small><?php echo mi18n("INFO_NUM_ROWS") ?></small>
+                <input type="text" class="text_medium" name="CMS_VAR[11]" value="<?php echo $module->boxRows ?>" aria-label="<?php echo mi18n("MSG_NUM_ROWS") ?>" />
+                <small><?php echo mi18n("INFO_NUM_ROWS") ?></small>
             </td>
         </tr>
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_ANIM_SPEED") ?>:</td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[12]" value="<?php echo $module->animSpeed ?>" aria-label="<?php echo mi18n("MSG_ANIM_SPEED") ?>"/> <?php echo mi18n("MILLISECONDS") ?> <br />
+                <input type="text" class="text_medium" name="CMS_VAR[12]" value="<?php echo $module->animSpeed ?>" aria-label="<?php echo mi18n("MSG_ANIM_SPEED") ?>"/>
+                <?php echo mi18n("MILLISECONDS") ?> <br />
                 <small><?php echo mi18n("INFO_ANIM_SPEED") ?></small>
             </td>
         </tr>
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_TIME_BETWEEN_SLIDES") ?>:</td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[13]" value="<?php echo $module->pauseTime ?>" aria-label="<?php echo mi18n("MSG_TIME_BETWEEN_SLIDES") ?>"/> <?php echo mi18n("MILLISECONDS") ?> <br />
+                <input type="text" class="text_medium" name="CMS_VAR[13]" value="<?php echo $module->pauseTime ?>" aria-label="<?php echo mi18n("MSG_TIME_BETWEEN_SLIDES") ?>"/>
+                <?php echo mi18n("MILLISECONDS") ?> <br />
             </td>
         </tr>
         <tr>
             <td class="vgtop text_medium"><?php echo mi18n("MSG_STARTPOS") ?>:</td>
             <td class="text_medium">
-                <input type="text" class="text_medium" name="CMS_VAR[14]" value="<?php echo $module->startSlide ?>" aria-label="<?php echo mi18n("MSG2_STARTPOS") ?>"/> <?php echo mi18n("MSG2_STARTPOS") ?> <br />
+                <input type="text" class="text_medium" name="CMS_VAR[14]" value="<?php echo $module->startSlide ?>" aria-label="<?php echo mi18n("MSG2_STARTPOS") ?>"/>
+                <?php echo mi18n("MSG2_STARTPOS") ?> <br />
                 <small><?php echo mi18n("INFO_STARTPOS") ?></small>
             </td>
         </tr>
@@ -223,9 +233,11 @@
                 <input type="checkbox" class="text_medium" name="CMS_VAR[15]" id="<?php echo $module->getIdValue('directionNav') ?>" value="1"<?php echo $module->getCheckedAttribute('directionNav') ?> aria-label="<?php echo mi18n("LBL_ENABLE_NAVIGATION") ?>"/>
                 <label for="<?php echo $module->getIdValue('directionNav') ?>"><?php echo mi18n("LBL_ENABLE_NAVIGATION") ?></label><br />
                 <br />
-                <input type="text" class="text_medium" name="CMS_VAR[26]" value="<?php echo $module->prevText ?>" aria-label="<?php echo mi18n("LBL_TEXT_PREVIOUS") ?>"/> <?php echo mi18n("LBL_TEXT_PREVIOUS") ?><br />
+                <input type="text" class="text_medium" name="CMS_VAR[26]" value="<?php echo $module->prevText ?>" aria-label="<?php echo mi18n("LBL_TEXT_PREVIOUS") ?>"/>
+                <?php echo mi18n("LBL_TEXT_PREVIOUS") ?><br />
                 <br />
-                <input type="text" class="text_medium" name="CMS_VAR[27]" value="<?php echo $module->nextText ?>" aria-label="<?php echo mi18n("LBL_TEXT_NEXT") ?>"/> <?php echo mi18n("LBL_TEXT_NEXT") ?><br />
+                <input type="text" class="text_medium" name="CMS_VAR[27]" value="<?php echo $module->nextText ?>" aria-label="<?php echo mi18n("LBL_TEXT_NEXT") ?>"/>
+                <?php echo mi18n("LBL_TEXT_NEXT") ?><br />
                 <br />
             </td>
         </tr>
@@ -240,9 +252,11 @@
                     <label for="<?php echo $module->getIdValue('controlNavThumbs') ?>"><?php echo mi18n("LBL_USE_THUMBNAILS") ?></label><br />
                 </div>
                 <br />
-                <input type="text" class="text_medium" name="CMS_VAR[20]" value="<?php echo $module->controlNavThumbsWidthX ?>" aria-label="<?php echo mi18n("LBL_THUMBNAIL_WIDTH") ?>"/> <?php echo mi18n("LBL_THUMBNAIL_WIDTH") ?><br />
+                <input type="text" class="text_medium" name="CMS_VAR[20]" value="<?php echo $module->controlNavThumbsWidthX ?>" aria-label="<?php echo mi18n("LBL_THUMBNAIL_WIDTH") ?>"/>
+                <?php echo mi18n("LBL_THUMBNAIL_WIDTH") ?><br />
                 <br />
-                <input type="text" class="text_medium" name="CMS_VAR[21]" value="<?php echo $module->controlNavThumbsHeightX ?>" aria-label="<?php echo mi18n("LBL_THUMBNAIL_HEIGHT") ?>"/> <?php echo mi18n("LBL_THUMBNAIL_HEIGHT") ?><br />
+                <input type="text" class="text_medium" name="CMS_VAR[21]" value="<?php echo $module->controlNavThumbsHeightX ?>" aria-label="<?php echo mi18n("LBL_THUMBNAIL_HEIGHT") ?>"/>
+                <?php echo mi18n("LBL_THUMBNAIL_HEIGHT") ?><br />
             </td>
         </tr>
         <tr>
